@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Soniya</title>
+<style>
+body {
+margin: 0;
+padding: 0;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(135deg, #6a0dad, #b266ff);
+font-family: 'Segoe UI', sans-serif;
+color: white;
+text-align: center;
+}
+
+.container {
+max-width: 600px;
+}
+
+button {
+padding: 15px 30px;
+font-size: 20px;
+border: none;
+border-radius: 30px;
+background-color: #ffffff;
+color: #6a0dad;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background-color: #f2e6ff;
+transform: scale(1.05);
+}
+
+.content {
+display: none;
+animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+font-size: 45px;
+margin-bottom: 10px;
+}
+
+p {
+font-size: 20px;
+margin: 10px 0;
+}
+
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<button id="startBtn" onclick="showBirthday()">🎉 Tap to Start 🎉</button>
+
+<div class="content" id="birthdayContent">
+<h1>🎂  𝑯𝑨𝑷𝑷𝒀 𝑩𝑰𝑹𝑻𝑯𝑫𝑨𝒀 𝑺𝑶𝑵𝑰𝑨 🤍💜</h1>
+<p>✨ May your day be as beautiful and special as you are ✨</p>
+<p>💫 Wishing you happiness, success, and endless smiles 💫</p>
+<p>🌸 Enjoy every moment of your special day 🌸</p>
+<p>🎁 You deserve all the love today and always 🎁</p>
+</div>
+</div>
+
+<script>
+function showBirthday() {
+document.getElementById("startBtn").style.display = "none";
+document.getElementById("birthdayContent").style.display = "block";
+}
+</script>
+
+</body>
+</html>
